@@ -1,3 +1,6 @@
+> **Moved / rebranded:** This collection now lives as **RespawnSaad Skills** with 54 updated open-source skills: https://github.com/JokerHTML/respawnsaad-skills
+> This old repo is kept for history and will point to the new home. Please use, star, and contribute to the new repo.
+
 # NeedCraft Skills — MEGA Bundle (FREE)
 
 18 production skills from [NeedCraft](https://needcraft.pages.dev) — the exact systems used to research, write, design, publish, and verify NeedCraft's daily AI content across Instagram, Threads, X, Facebook, LinkedIn, Pinterest, and YouTube. **Free forever, MIT licensed.** Use them, fork them, improve them.
