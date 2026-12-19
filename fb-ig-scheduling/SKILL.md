@@ -6,7 +6,7 @@ license: MIT
 metadata:
   version: 1.0.0
   date: 2026-11-16
-  author: Muhammad Saad Ranjha / NeedCraft
+  author: Muhammad Saad Ranjha / RespawnSaad
 ---
 
 # Facebook & Instagram Scheduling
