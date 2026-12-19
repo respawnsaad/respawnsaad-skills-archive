@@ -55,7 +55,7 @@ Success Criterion 1.4.3 (Level AA).
 
 ## Example images — real output
 
-Three cards from a real NeedCraft carousel (Qwen-Image-2.1 launch, Sep 2026), rendered by the NeedCraft carousel builder (1080×1350): cover, text card, brand end card.
+Three cards from a real RespawnSaad carousel (Qwen-Image-2.1 launch, Sep 2026), rendered by the RespawnSaad carousel builder (1080×1350): cover, text card, brand end card.
 
 ![Cover card](examples/images/carousel-qwen-card-1.png)
 
