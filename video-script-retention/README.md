@@ -35,7 +35,7 @@ Duration estimates are rough (±15% around 150 wpm) — the read-aloud test is t
 
 ## Example images — real output
 
-Three storyboard frames from NeedCraft reel-01 (product intro), showing the retention structure in order — hook, problem, CTA (1080×1920).
+Three storyboard frames from RespawnSaad reel-01 (product intro), showing the retention structure in order — hook, problem, CTA (1080×1920).
 
 ![Hook — AI can write your email in 30 seconds](examples/images/reel-01-s1-hook.png)
 
