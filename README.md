@@ -12,9 +12,9 @@
 > **Moved / rebranded:** This collection now lives as **RespawnSaad Skills** with 54 updated open-source skills: https://github.com/JokerHTML/respawnsaad-skills
 > This old repo is kept for history and will point to the new home. Please use, star, and contribute to the new repo.
 
-# NeedCraft Skills — MEGA Bundle (FREE)
+# RespawnSaad Skills — MEGA Bundle (FREE)
 
-18 production skills from [NeedCraft](https://needcraft.pages.dev) — the exact systems used to research, write, design, publish, and verify NeedCraft's daily AI content across Instagram, Threads, X, Facebook, LinkedIn, Pinterest, and YouTube. **Free forever, MIT licensed.** Use them, fork them, improve them.
+18 production skills from [RespawnSaad](https://github.com/respawnsaad) — the exact systems used to research, write, design, publish, and verify RespawnSaad's daily AI content across Instagram, Threads, X, Facebook, LinkedIn, Pinterest, and YouTube. **Free forever, MIT licensed.** Use them, fork them, improve them.
 
 > **What this is:** every skill is a folder with a `SKILL.md` (the instructions your AI agent follows), a `README.md`, worked examples, and an MIT `LICENSE`. Install the whole bundle or one skill at a time — see [INSTALL.md](INSTALL.md).
 
@@ -45,12 +45,12 @@
 
 ## Image proof — real outputs only
 
-Five skills carry real example images under `examples/images/`. Every image is a genuine NeedCraft output, visually verified, with its provenance in the skill's README:
+Five skills carry real example images under `examples/images/`. Every image is a genuine RespawnSaad output, visually verified, with its provenance in the skill's README:
 
 - **top5-rankings** — the full 8-slide "5 Free AI Tools, Ranked" Instagram carousel plus the Pinterest version, published live on 16 Nov 2026 ([Instagram post](https://www.instagram.com/p/DfzFntfjqgM/)).
-- **carousel-thumbnail-design** — three cards from a real carousel (cover, text card, brand end card), rendered by the NeedCraft carousel builder.
+- **carousel-thumbnail-design** — three cards from a real carousel (cover, text card, brand end card), rendered by the RespawnSaad carousel builder.
 - **prompt-writing** — the Pinterest asset from the 16 Nov 2026 Top 5 post, whose copy was written with the skill's prompt block.
-- **video-script-retention** — three storyboard frames (hook, problem, CTA) from NeedCraft reel-01.
+- **video-script-retention** — three storyboard frames (hook, problem, CTA) from RespawnSaad reel-01.
 - **post-publish-qa** — a real QC before/after pair: frame 28 of reel-01 as caught broken, and after the fix.
 
 Skills without images are text-only by design — no screenshot was fabricated to fill a slot. No image in this bundle was AI-generated as proof, and no number on any image is unverified.
@@ -59,10 +59,10 @@ Skills without images are text-only by design — no screenshot was fabricated t
 
 ```bash
 # Whole bundle (after this repo is public)
-npx skills add JokerHTML/needcraft-skills
+npx skills add JokerHTML/respawnsaad-skills
 
 # One skill only
-npx skills add JokerHTML/needcraft-skills --skill top5-rankings
+npx skills add JokerHTML/respawnsaad-skills --skill top5-rankings
 ```
 
 Works today from a local copy too — see [INSTALL.md](INSTALL.md) for the local-path commands (Claude Code, Codex, and generic agents).
@@ -71,10 +71,10 @@ Works today from a local copy too — see [INSTALL.md](INSTALL.md) for the local
 
 MIT — see [LICENSE](LICENSE). Free for personal and commercial use.
 
-## From NeedCraft
+## From RespawnSaad
 
-- Website: <https://needcraft.pages.dev>
-- The GTA VI Shorts Editing Skill (separate product): <https://needcraftco.gumroad.com/l/gta-vi-shorts-editing-skill>
+- Website: <https://github.com/respawnsaad>
+- The GTA VI Shorts Editing Skill (separate product): <https://github.com/respawnsaad/l/gta-vi-shorts-editing-skill>
 - Free skill (GitHub): <https://github.com/JokerHTML/gta-vi-shorts-editing>
 
-Built by Muhammad Saad Ranjha / NeedCraft. Questions or fixes: open an issue.
+Built by Muhammad Saad Ranjha / RespawnSaad. Questions or fixes: open an issue.
