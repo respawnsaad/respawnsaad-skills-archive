@@ -1,13 +1,13 @@
-# Install — NeedCraft Skills MEGA Bundle
+# Install — RespawnSaad Skills MEGA Bundle
 
 ## Option A — from GitHub (once the repo is public)
 
 ```bash
 # Whole bundle — installs all 18 skills
-npx skills add JokerHTML/needcraft-skills
+npx skills add JokerHTML/respawnsaad-skills
 
 # One skill only
-npx skills add JokerHTML/needcraft-skills --skill top5-rankings
+npx skills add JokerHTML/respawnsaad-skills --skill top5-rankings
 ```
 
 The `skills` CLI detects your agent (Claude Code, Codex, Cursor, and others) and installs into its skills directory. Verify with the agent: ask it to list its skills — all 18 names should appear.
@@ -20,10 +20,10 @@ Clone or download this repo, then install with the `skills` CLI (verified 16 Nov
 
 ```bash
 # Whole bundle, non-interactive (Claude Code, global scope)
-npx skills add /path/to/needcraft-skills --skill ai-agents-automation ai-content-qa ai-seo-discovery ai-tool-research carousel-thumbnail-design color-grading fb-ig-scheduling feedback-loop human-gates human-reply motion-graphics platform-policy-disclosure post-publish-qa prompt-writing top5-rankings trend-intelligence video-script-retention youtube-operator -g -y --agent claude-code
+npx skills add /path/to/respawnsaad-skills --skill ai-agents-automation ai-content-qa ai-seo-discovery ai-tool-research carousel-thumbnail-design color-grading fb-ig-scheduling feedback-loop human-gates human-reply motion-graphics platform-policy-disclosure post-publish-qa prompt-writing top5-rankings trend-intelligence video-script-retention youtube-operator -g -y --agent claude-code
 
 # One skill only
-npx skills add /path/to/needcraft-skills --skill top5-rankings -g -y --agent claude-code
+npx skills add /path/to/respawnsaad-skills --skill top5-rankings -g -y --agent claude-code
 ```
 
 Without `--skill ...` the CLI shows an interactive multi-select of all 18 skills — pick what you want. Omit `--agent claude-code` to let it detect your agent, or replace with `cursor`, `codex`, etc.
@@ -32,19 +32,19 @@ Or copy the folders by hand (same result — every skill is self-contained):
 
 ```bash
 # Claude Code — whole bundle (user scope)
-cp -r needcraft-skills/* ~/.claude/skills/
+cp -r respawnsaad-skills/* ~/.claude/skills/
 
 # Claude Code — one skill (user scope)
-cp -r needcraft-skills/top5-rankings ~/.claude/skills/
+cp -r respawnsaad-skills/top5-rankings ~/.claude/skills/
 
 # Claude Code — project scope (this project only)
-cp -r needcraft-skills/top5-rankings .claude/skills/
+cp -r respawnsaad-skills/top5-rankings .claude/skills/
 
 # Codex — whole bundle
-cp -r needcraft-skills/* ~/.codex/skills/
+cp -r respawnsaad-skills/* ~/.codex/skills/
 
 # Codex — one skill
-cp -r needcraft-skills/top5-rankings ~/.codex/skills/
+cp -r respawnsaad-skills/top5-rankings ~/.codex/skills/
 ```
 
 For any other agent, copy the skill folder into that agent's skills directory — every skill is self-contained (`SKILL.md` + `README.md` + `examples/` + `LICENSE`), so a plain copy is a complete install.
