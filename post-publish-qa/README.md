@@ -54,7 +54,7 @@ only in the platform's own insights or support channels.
 
 ## Example images — real proof
 
-Frame 28 of NeedCraft reel-01 as the QC pass caught it (broken: overlapping text, cut-off lines, misplaced price box) and after the fix (clean layout). Same frame, before and after — this is the check this skill exists to run.
+Frame 28 of RespawnSaad reel-01 as the QC pass caught it (broken: overlapping text, cut-off lines, misplaced price box) and after the fix (clean layout). Same frame, before and after — this is the check this skill exists to run.
 
 ![Frame 28 — before the fix](examples/images/reel-01-qc-f28-before.png)
 
