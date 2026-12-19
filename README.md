@@ -1,3 +1,14 @@
+# RespawnSaad Skills
+
+> **This is an old version.** All skills have moved, updated and renamed, to one place:
+> **https://github.com/respawnsaad/respawnsaad-skills**
+>
+> Install: `npx skills add respawnsaad/respawnsaad-skills`
+>
+> This repository is archived and no longer updated. Please use the new repository.
+
+---
+
 > **Moved / rebranded:** This collection now lives as **RespawnSaad Skills** with 54 updated open-source skills: https://github.com/JokerHTML/respawnsaad-skills
 > This old repo is kept for history and will point to the new home. Please use, star, and contribute to the new repo.
 
